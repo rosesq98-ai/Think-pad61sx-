@@ -1,0 +1,185 @@
+
+/* التصميم العام */
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+              url('img/b.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  direction: rtl;
+}
+
+/* الهيدر */
+header {
+  text-align: center;
+  padding: 50px 20px 20px;
+}
+
+header h1 {
+  color: #fd0000;
+  text-shadow: 0 0 10px #fd0000, 0 0 20px #fd0000;
+  font-size: 36px;
+}
+
+/* شبكة صور الألعاب */
+.games-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+}
+
+/* صندوق اللعبة */
+.game-box {
+  background-color: rgba(0, 0, 0, 0.6);
+  border: 2px solid #00b1eb;
+  box-shadow: 0 0 15px #00b1eb;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.game-box:hover {
+  transform: scale(1.05);
+}
+
+/* صورة اللعبة */
+.game-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* اسم اللعبة */
+.game-box h2 {
+  padding: 15px;
+  color: #0ff;
+  text-shadow: 0 0 5px #0ff;
+  font-size: 18px;
+}
+
+/* الفوتر */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.product-card {
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid #0ff;
+  box-shadow: 0 0 20px #0ff;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  color: white;
+  width: 100%;
+  max-width: 180px;
+  margin: auto;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px #0ff;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  max-height: 120px;
+  object-fit: contain;
+}
+
+.buy-btn {
+  display: inline-block;
+  background: #0ff;
+  color: black;
+  font-weight: bold;
+  padding: 8px 14px;
+  margin-top: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 0 12px #0ff;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0ff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  margin: 40px auto;
+}
+
+#header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#header a {
+  margin: 0 10px;
+  color: #0ff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+#header a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #0ff;
+}
+
+#footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #aaa;
+  margin-top: 40px;
+  border-top: 1px solid #0ff;
+}
+
+#footer a {
+  color: #0ff;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 8px;
+}
+
+#footer a:hover {
+  color: white;
+  text-shadow: 0 0 10px #0ff;
+}
+
+@media (max-width: 500px) {
+  .buy-btn {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+
+  .product-card {
+    max-width: 150px;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  #header a {
+    font-size: 16px;
+  }
+}
