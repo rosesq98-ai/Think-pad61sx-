@@ -1,0 +1,51 @@
+GitHub CLI Setup — Kali Linux
+
+Install GitHub CLI and connect using HTTPS
+
+1. Update package lists
+
+sudo apt update
+
+2. Install required tools
+
+sudo apt install wget git -y
+
+3. Create APT keyrings directory
+
+sudo mkdir -p -m 755 /etc/apt/keyrings
+
+4. Download GitHub CLI signing key
+
+wget -qO- https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo tee /etc/apt/keyrings/githubcli-archive-keyring.gpg > /dev/null
+
+5. Set key permissions
+
+sudo chmod go+r /etc/apt/keyrings/githubcli-archive-keyring.gpg
+
+6. Add official GitHub CLI repository
+
+echo “deb [arch=$(dpkg –print-architecture) signed-by=/etc/apt/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main” | sudo tee /etc/apt/sources.list.d/github-cli.list
+
+7. Update repositories
+
+sudo apt update
+
+8. Install GitHub CLI
+
+sudo apt install gh -y
+
+9. Check installation
+
+gh –version
+
+10. Login to GitHub using HTTPS and browser authentication
+
+gh auth login –hostname github.com –git-protocol https –web
+
+11. Configure Git to use GitHub CLI authentication
+
+gh auth setup-git
+
+12. Verify account connection
+
+gh auth status
